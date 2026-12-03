@@ -199,6 +199,24 @@ tbody th a{color:var(--text)}
 .excl li{break-inside:avoid;margin:0 0 10px}
 @media (max-width:760px){.excl{columns:1}}
 .backlink{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.toplist{display:flex;flex-direction:column;gap:10px}
+.toprow{display:grid;grid-template-columns:44px 96px minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 18px 14px 14px;box-shadow:var(--shadow);color:var(--text)}
+.toprow:hover{text-decoration:none;border-color:var(--accent)}
+.toprow:first-child{border-color:color-mix(in srgb,var(--good) 50%,var(--line))}
+.tnum{font-size:30px;font-weight:700;letter-spacing:-.03em;color:var(--accent);text-align:center}
+.toprow:first-child .tnum{color:var(--good)}
+.timg{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:14px}
+.ttxt{display:flex;flex-direction:column;gap:5px;min-width:0}
+.tname{font-size:18px;letter-spacing:-.01em;line-height:1.2}
+.tstats{display:flex;flex-wrap:wrap;gap:6px}
+.tstats span{font-size:12.5px;color:var(--muted);background:var(--card2);border-radius:999px;padding:3px 9px}
+.tstats span:first-child{color:var(--text);font-weight:600}
+.twhy{font-size:14.5px;color:var(--muted);line-height:1.45}
+.tcons{font-size:13.5px;color:var(--bad)}
+.tprice{text-align:right;font-weight:700;font-size:20px;white-space:nowrap}
+.tprice small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+@media (max-width:700px){.toprow{grid-template-columns:34px 72px minmax(0,1fr);gap:12px;padding:12px;align-items:start}.tnum{padding-top:20px}.timg{width:72px;height:72px}.tnum{font-size:24px}.tprice{grid-column:3;text-align:left}}
+.topb{margin-right:4px}
 </style>
 </head>
 <body>
@@ -208,15 +226,72 @@ tbody th a{color:var(--text)}
   <a class="backlink fade" href="./">← к сравнению трёх подушек</a><br>
   <span class="eyebrow fade">Обзор рынка · Бразилия</span>
   <h1 class="fade d1">Анатомические подушки средней и высокой жёсткости</h1>
-  <p class="lead fade d2">Прошлась по Amazon.com.br, магазинам Sleep House и Empório do Lençol и сайтам Reconflex, Duoflex и Altenburg. Отобрала <b style="color:var(--text)">10 подушек</b>: не мягкие, с анатомическими выемками, без валиков. Ниже — почему отсеяла остальные.</p>
+  <p class="lead fade d2">Прошлась по Amazon.com.br, магазинам Sleep House и Empório do Lençol и сайтам Reconflex, Duoflex и Altenburg. Отобрала <b style="color:var(--text)">10 подушек</b>: не мягкие, с анатомическими выемками, без валиков. Сначала — <a href="#top5">топ-5</a> с лучшими отзывами, ниже — все 10 и почему отсеяла остальные.</p>
   <div class="meta fade d3">
-    <span class="chip">Цены проверены <b>02.12.2026</b></span>
-    <span class="chip">Курс ЦБ Бразилии (PTAX, продажа) на 01.12.2026: <b>$1 = R$ 5,5686</b></span>
+    <span class="chip">Цены проверены <b>03.12.2026</b></span>
+    <span class="chip">Курс ЦБ Бразилии (PTAX, продажа) на 03.12.2026: <b>$1 = R$ 5,6065</b></span>
     <span class="chip"><span class="ok">●</span> доставку в Рио проверила в корзине · <span class="unv">●</span> не удалось проверить</span>
   </div>
 </header>
 
-<section id="method" style="padding-top:10px">
+
+<section id="top5" style="padding-top:8px">
+  <h2 class="fade">Топ-5 по отзывам и вашим условиям</h2>
+  <p class="sub fade d1">Порядок: сначала оценка покупателей и доля плохих оценок (1–2 ★), потом — насколько точно подтверждено, что подушка не мягкая, форма, размер под наволочку, материал и доставка. Звёзды — с Amazon.com.br на 03.12.2026.</p>
+  <div class="toplist">
+    <a class="toprow fade d1" href="#drcoluna">
+      <span class="tnum">1</span>
+      <img class="timg" src="img/drc-1.jpg" alt="Dr. Coluna NASA Cervical" referrerpolicy="no-referrer" loading="lazy">
+      <span class="ttxt"><b class="tname">Dr. Coluna NASA Cervical</b>
+        <span class="tstats"><span>4,5 ★ · 565 оценок</span><span>5 ★: 77%</span><span>1–2 ★: 7%</span><span>Волна</span><span>Жёсткая</span></span>
+        <span class="twhy">Лучшие отзывы во всей выборке. Жёсткая по отзывам: «Ele é bem firme, manteve a altura durante toda a noite».</span>
+        <span class="tcons">Минус: маленькая (51 × 34 см), синтетика</span></span>
+      <span class="tprice">$26,24<small>R$ 147,12 + доставка</small></span>
+    </a>
+    <a class="toprow fade d2" href="#ortobom">
+      <span class="tnum">2</span>
+      <img class="timg" src="img/orto-1.jpg" alt="Ortobom Conforto Anatômico (NASA)" referrerpolicy="no-referrer" loading="lazy">
+      <span class="ttxt"><b class="tname">Ortobom Conforto Anatômico (NASA)</b>
+        <span class="tstats"><span>4,2 ★ · 1 091 оценка</span><span>5 ★: 67%</span><span>1–2 ★: 11%</span><span>Бабочка</span><span>Жёсткая</span></span>
+        <span class="twhy">Больше всего оценок. Форма «бабочка» — выемка под голову и вырезы под плечи. Жёсткая по отзывам: «bem firme». Самая дешёвая.</span>
+        <span class="tcons">Минус: один отзыв о проседании со временем; продавец сторонний</span></span>
+      <span class="tprice">$16,38<small>R$ 91,86 + доставка</small></span>
+    </a>
+    <a class="toprow fade d3" href="#jinyuhay">
+      <span class="tnum">3</span>
+      <img class="timg" src="img/jiny-1.jpg" alt="JINYUHAY — «бабочка» из memory foam" referrerpolicy="no-referrer" loading="lazy">
+      <span class="ttxt"><b class="tname">JINYUHAY — «бабочка» из memory foam</b>
+        <span class="tstats"><span>4,4 ★ · 70 оценок</span><span>5 ★: 74%</span><span>1–2 ★: 10%</span><span>Бабочка</span><span>Средне-жёсткая</span></span>
+        <span class="twhy">«Бабочка» со второй по величине оценкой. Продавец: «firme mas não rígida» — упругая, но не каменная.</span>
+        <span class="tcons">Минус: скорее средне-жёсткая: есть отзыв «Macio»; размер не указан</span></span>
+      <span class="tprice">$25,17<small>R$ 141,11 + доставка</small></span>
+    </a>
+    <a class="toprow fade d4" href="#fresh">
+      <span class="tnum">4</span>
+      <img class="timg" src="img/fresh-1.jpg" alt="Duoflex Fresh Cervical AT2100" referrerpolicy="no-referrer" loading="lazy">
+      <span class="ttxt"><b class="tname">Duoflex Fresh Cervical AT2100</b>
+        <span class="tstats"><span>4,2 ★ · 71 оценка</span><span>5 ★: 66%</span><span>1–2 ★: 15%</span><span>Волна</span><span>Жёсткая</span></span>
+        <span class="twhy">Жёсткость подтверждают и Duoflex («Firme»), и покупатели. Садится в вашу наволочку 50 × 70.</span>
+        <span class="tcons">Минус: полиуретан; кому-то слишком жёсткая и высокая</span></span>
+      <span class="tprice">$20,32<small>R$ 113,90 + доставка</small></span>
+    </a>
+    <a class="toprow fade d4" href="#duoflex">
+      <span class="tnum">5</span>
+      <img class="timg" src="img/lnc-1.jpg" alt="Duoflex Natural Látex Cervical LN2100" referrerpolicy="no-referrer" loading="lazy">
+      <span class="ttxt"><b class="tname">Duoflex Natural Látex Cervical LN2100</b>
+        <span class="tstats"><span>4,1 ★ · 62 оценки</span><span>5 ★: 65%</span><span>1–2 ★: 15%</span><span>Волна</span><span>Средняя</span></span>
+        <span class="twhy">Единственная в топе из натурального латекса. Лучше всех садится в наволочку, доставка в Рио проверена, гарантия 2 года.</span>
+        <span class="tcons">Минус: средняя, а не жёсткая; 13% единиц — больше, чем у остальных из топа</span></span>
+      <span class="tprice">$52,51<small>в Рио с доставкой</small></span>
+    </a>
+  </div>
+  <div class="box fade" style="margin-top:14px">
+    <h3>Почему не в топе</h3>
+    <ul><li><b>TEMPUR Original</b> — Эксперты хвалят, но у обычных покупателей американской версии (TEMPUR-Ergo Neck на Amazon) — 3,9 ★ из 4 585 оценок, 19% оценок 1–2 ★; жалуются, что слишком твёрдая. И стоит $454.</li><li><b>Reconflex Cervical Relax и Visco Firme</b> — Хорошие по характеристикам, но оценок покупателей я не нашла ни на сайте Reconflex, ни на Amazon — подтвердить «хорошие отзывы» нечем. Плюс доставка в Рио R$ 250 и 15 рабочих дней.</li><li><b>Sleep Complements Visco Cervical</b> — Сейчас нет в наличии.</li><li><b>Linlight Borboleta D50</b> — 3,9 ★ при 28 оценках, 22% оценок 1–2 ★.</li></ul>
+  </div>
+</section>
+
+<section id="method">
   <div class="method fade">
     <img class="sticker" id="sticker" src="img/cat-black.jpg" alt="Милый чёрный котик спит на подушке" width="118" height="67">
     <h3>Как отбирала</h3>
@@ -235,7 +310,7 @@ tbody th a{color:var(--text)}
   <div class="tablewrap fade d2">
     <table>
       <thead><tr><th>Подушка</th><th>Форма</th><th>Жёсткость</th><th>Материал</th><th>Размер</th><th>Отзывы</th><th>Цена</th><th>Доставка в Рио</th><th>Итого</th></tr></thead>
-      <tbody><tr><th><a href="#ortobom">1. Ortobom Conforto Anatômico (NASA)</a></th><td>Бабочка</td><td>Жёсткая<br><small>отзывы</small></td><td>Вязкоупругая пена</td><td>52 × 38 см</td><td>4,2 ★ (1 091)</td><td style="white-space:nowrap">$16,50<br><small>R$ 91,86</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$16,50<br><small>+ доставка</small></b></td></tr><tr><th><a href="#linlight50">2. Linlight Borboleta D50</a></th><td>Бабочка</td><td>Жёсткая<br><small>продавец + отзывы</small></td><td>Вязкоупругая пена D50</td><td>60 × 35 см</td><td>3,9 ★ (25)</td><td style="white-space:nowrap">$28,66<br><small>R$ 159,60</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$28,66<br><small>+ доставка</small></b></td></tr><tr><th><a href="#jinyuhay">3. JINYUHAY — «бабочка» из memory foam</a></th><td>Бабочка</td><td>Средне-жёсткая<br><small>продавец; отзывы расходятся</small></td><td>Вязкоупругая пена</td><td>не указан</td><td>4,4 ★ (70)</td><td style="white-space:nowrap">$25,68<br><small>R$ 143,01</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$25,68<br><small>+ доставка</small></b></td></tr><tr><th><a href="#tempur">4. TEMPUR Original (в США — TEMPUR-Neck)</a></th><td>Волна</td><td>Жёсткая<br><small>обзоры</small></td><td>Пена TEMPUR</td><td>61 × 31 см</td><td>Tom's Guide, AARP, MNT</td><td style="white-space:nowrap">$408,09<br><small>R$ 2 272,51</small></td><td><span class="ok">●</span> R$ 45,41<br><small>PAC, 7 раб. дней</small></td><td style="white-space:nowrap"><b>$416,25</b></td></tr><tr><th><a href="#reconflex">5. Reconflex Látex Natural Cervical Relax</a></th><td>Волна</td><td>Жёсткая<br><small>производитель</small></td><td>100% натуральный латекс (по заявлению Reconflex)</td><td>60 × 40 см</td><td>—</td><td style="white-space:nowrap">$70,04<br><small>R$ 390</small></td><td><span class="ok">●</span> R$ 250<br><small>15 раб. дней</small></td><td style="white-space:nowrap"><b>$114,93</b></td></tr><tr><th><a href="#duoflex">6. Duoflex Natural Látex Cervical LN2100</a></th><td>Волна</td><td>Средняя<br><small>производитель</small></td><td>Натуральный латекс</td><td>под 50 × 70</td><td>4,1 ★ (61)</td><td style="white-space:nowrap">$46,69<br><small>R$ 259,99</small></td><td><span class="ok">●</span> R$ 57,26<br><small>6 раб. дней</small></td><td style="white-space:nowrap"><b>$52,87</b></td></tr><tr><th><a href="#reconvisco">7. Reconflex Visco Cervical Firme</a></th><td>Волна</td><td>Жёсткая<br><small>производитель</small></td><td>Вязкоупругая пена</td><td>45 × 65 см</td><td>—</td><td style="white-space:nowrap">$37,71<br><small>R$ 210</small></td><td><span class="ok">●</span> R$ 250<br><small>15 раб. дней</small></td><td style="white-space:nowrap"><b>$82,61</b></td></tr><tr><th><a href="#sleepc">8. Sleep Complements Visco Cervical</a></th><td>Волна</td><td>Жёсткая<br><small>магазин</small></td><td>Вязкоупругая пена</td><td>60 × 40 см</td><td>—</td><td style="white-space:nowrap">$55,13<br><small>R$ 307</small></td><td><span class="ok">●</span> R$ 25,75<br><small>PAC, 7 раб. дней</small></td><td style="white-space:nowrap"><b>$59,75</b></td></tr><tr><th><a href="#fresh">9. Duoflex Fresh Cervical AT2100</a></th><td>Волна</td><td>Жёсткая<br><small>производитель + отзывы</small></td><td>Полиуретановая пена</td><td>под 50 × 70</td><td>4,2 ★ (71)</td><td style="white-space:nowrap">$20,45<br><small>R$ 113,90</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$20,45<br><small>+ доставка</small></b></td></tr><tr><th><a href="#drcoluna">10. Dr. Coluna NASA Cervical</a></th><td>Волна</td><td>Жёсткая<br><small>отзывы</small></td><td>Вязкоупругая пена с гелем</td><td>51 × 34 см</td><td>4,5 ★ (564)</td><td style="white-space:nowrap">$26,42<br><small>R$ 147,12</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$26,42<br><small>+ доставка</small></b></td></tr></tbody>
+      <tbody><tr><th><a href="#ortobom">1. Ortobom Conforto Anatômico (NASA)</a></th><td>Бабочка</td><td>Жёсткая<br><small>отзывы</small></td><td>Вязкоупругая пена</td><td>52 × 38 см</td><td>4,2 ★ (1 091)</td><td style="white-space:nowrap">$16,38<br><small>R$ 91,86</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$16,38<br><small>+ доставка</small></b></td></tr><tr><th><a href="#linlight50">2. Linlight Borboleta D50</a></th><td>Бабочка</td><td>Жёсткая<br><small>продавец + отзывы</small></td><td>Вязкоупругая пена D50</td><td>60 × 35 см</td><td>3,9 ★ (28)</td><td style="white-space:nowrap">$28,47<br><small>R$ 159,60</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$28,47<br><small>+ доставка</small></b></td></tr><tr><th><a href="#jinyuhay">3. JINYUHAY — «бабочка» из memory foam</a></th><td>Бабочка</td><td>Средне-жёсткая<br><small>продавец; отзывы расходятся</small></td><td>Вязкоупругая пена</td><td>не указан</td><td>4,4 ★ (70)</td><td style="white-space:nowrap">$25,17<br><small>R$ 141,11</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$25,17<br><small>+ доставка</small></b></td></tr><tr><th><a href="#tempur">4. TEMPUR Original (в США — TEMPUR-Neck)</a></th><td>Волна</td><td>Жёсткая<br><small>обзоры</small></td><td>Пена TEMPUR</td><td>61 × 31 см</td><td>эксперты; покупатели США 3,9 ★ (4 585)</td><td style="white-space:nowrap">$453,97<br><small>R$ 2 545,21</small></td><td><span class="ok">●</span> R$ 48,13<br><small>PAC, 7 раб. дней</small></td><td style="white-space:nowrap"><b>$462,56</b></td></tr><tr><th><a href="#reconflex">5. Reconflex Látex Natural Cervical Relax</a></th><td>Волна</td><td>Жёсткая<br><small>производитель</small></td><td>100% натуральный латекс (по заявлению Reconflex)</td><td>60 × 40 см</td><td>—</td><td style="white-space:nowrap">$69,56<br><small>R$ 390</small></td><td><span class="ok">●</span> R$ 250<br><small>15 раб. дней</small></td><td style="white-space:nowrap"><b>$114,15</b></td></tr><tr><th><a href="#duoflex">6. Duoflex Natural Látex Cervical LN2100</a></th><td>Волна</td><td>Средняя<br><small>производитель</small></td><td>Натуральный латекс</td><td>под 50 × 70</td><td>4,1 ★ (62)</td><td style="white-space:nowrap">$46,37<br><small>R$ 259,99</small></td><td><span class="ok">●</span> R$ 57,26<br><small>6 раб. дней</small></td><td style="white-space:nowrap"><b>$52,51</b></td></tr><tr><th><a href="#reconvisco">7. Reconflex Visco Cervical Firme</a></th><td>Волна</td><td>Жёсткая<br><small>производитель</small></td><td>Вязкоупругая пена</td><td>45 × 65 см</td><td>—</td><td style="white-space:nowrap">$37,46<br><small>R$ 210</small></td><td><span class="ok">●</span> R$ 250<br><small>15 раб. дней</small></td><td style="white-space:nowrap"><b>$82,05</b></td></tr><tr><th><a href="#sleepc">8. Sleep Complements Visco Cervical</a></th><td>Волна</td><td>Жёсткая<br><small>магазин</small></td><td>Вязкоупругая пена</td><td>60 × 40 см</td><td>—</td><td style="white-space:nowrap">$60,23<br><small>R$ 337,70</small></td><td><span class="unv">●</span> нет в наличии</td><td style="white-space:nowrap"><b>$60,23<br><small>+ доставка</small></b></td></tr><tr><th><a href="#fresh">9. Duoflex Fresh Cervical AT2100</a></th><td>Волна</td><td>Жёсткая<br><small>производитель + отзывы</small></td><td>Полиуретановая пена</td><td>под 50 × 70</td><td>4,2 ★ (71)</td><td style="white-space:nowrap">$20,32<br><small>R$ 113,90</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$20,32<br><small>+ доставка</small></b></td></tr><tr><th><a href="#drcoluna">10. Dr. Coluna NASA Cervical</a></th><td>Волна</td><td>Жёсткая<br><small>отзывы</small></td><td>Вязкоупругая пена с гелем</td><td>51 × 34 см</td><td>4,5 ★ (565)</td><td style="white-space:nowrap">$26,24<br><small>R$ 147,12</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$26,24<br><small>+ доставка</small></b></td></tr></tbody>
     </table>
   </div>
   <p class="note">Ваша наволочка enVy COPPER Queen — 50,8 × 76,2 см. Ближе всего к ней подушки «под наволочку 50 × 70»: Duoflex LN2100, Duoflex Fresh Cervical и Reconflex Visco Cervical Firme (45 × 65).</p>
@@ -256,7 +331,7 @@ tbody th a{color:var(--text)}
       <div class="thumbs"></div>
     </div>
     <div class="mbody">
-      <span class="rank r3">Жёсткая · по отзывам покупателей</span>
+      <span class="rank r2 topb">Топ-2</span> <span class="rank r3">Жёсткая · по отзывам покупателей</span>
       <h3>1. Ortobom Conforto Anatômico (NASA)</h3>
       <p class="brandline">«Бабочка» из вязкоупругой пены: углубление под голову и вырезы под плечи</p>
       <ul class="specs">
@@ -269,7 +344,7 @@ tbody th a{color:var(--text)}
         <div class="plus"><h4>Плюсы</h4><ul><li>Больше всего отзывов среди «бабочек»: 1 091 оценка, 4,2 из 5</li><li>О жёсткости пишут прямо: «Ele é realmente firme», «não é um travesseiro macio, ele é bem firme», «Travesseiro muito firme»</li><li>Самая доступная в выборке</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Синтетика (вязкоупругая пена), может греть</li><li>В одном отзыве: «com o passar dos dias, o produto afundou/abaixou muito»</li><li>Продаёт сторонний продавец (LuckBaby Store), не Amazon; 52 × 38 см — заметно меньше наволочки</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0BDZWR7NP" target="_blank" rel="noopener"><span class="n">Amazon.com.br · LuckBaby Store<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$16,50<small>R$ 91,86</small></span></a></div><p class="note">Бренд «Ortobom Conforto Anatômico» виден на фото упаковки у продавца; в карточке Amazon бренд указан как «Paulo Cezar Enxovais».</p></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0BDZWR7NP" target="_blank" rel="noopener"><span class="n">Amazon.com.br · LuckBaby Store<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$16,38<small>R$ 91,86</small></span></a></div><p class="note">Бренд «Ortobom Conforto Anatômico» виден на фото упаковки у продавца; в карточке Amazon бренд указан как «Paulo Cezar Enxovais».</p></div>
     </div>
   </article>
   <article class="mcard fade" id="linlight50">
@@ -290,13 +365,13 @@ tbody th a{color:var(--text)}
         <li><span>Форма</span>Бабочка: углубление под голову, вырезы под плечи, две высоты</li>
         <li><span>Материал</span>Вязкоупругая пена D50 (memory foam), синтетика</li>
         <li><span>Размер</span>60 × 35 × 10 см (по данным Amazon; на схеме продавца 61 × 34, высота 8–12 см)</li>
-        <li><span>Отзывы</span>3,9 ★ · 25 оценок</li>
+        <li><span>Отзывы</span>3,9 ★ · 28 оценок</li>
       </ul>
       <div class="pc">
         <div class="plus"><h4>Плюсы</h4><ul><li>Самая жёсткая из «бабочек»: в отзывах «Bem firme», «Muito duro»</li><li>Две высоты в одной подушке</li><li>Отправляет сам Amazon (продавец — Flavi Variedades), съёмный стираемый чехол</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Мало отзывов и средняя оценка — 3,9 из 5</li><li>В одном отзыве: подушка «não preenche o espaço de tecido e fica menor, meio murcho»</li><li>Синтетика; новая модель — долговечность не проверена отзывами</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0HFMHHWFK" target="_blank" rel="noopener"><span class="n">Amazon.com.br · отправка Amazon<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$28,66<small>R$ 159,60</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0HFMHHWFK" target="_blank" rel="noopener"><span class="n">Amazon.com.br · отправка Amazon<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$28,47<small>R$ 159,60</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="jinyuhay">
@@ -310,7 +385,7 @@ tbody th a{color:var(--text)}
       <div class="thumbs"></div>
     </div>
     <div class="mbody">
-      <span class="rank r1">Средне-жёсткая · продавец («firme mas não rígida»), отзывы расходятся</span>
+      <span class="rank r2 topb">Топ-3</span> <span class="rank r1">Средне-жёсткая · продавец («firme mas não rígida»), отзывы расходятся</span>
       <h3>3. JINYUHAY — «бабочка» из memory foam</h3>
       <p class="brandline">Эргономичная подушка с центральной выемкой и вырезами под плечи</p>
       <ul class="specs">
@@ -323,7 +398,7 @@ tbody th a{color:var(--text)}
         <div class="plus"><h4>Плюсы</h4><ul><li>Высокая оценка — 4,4 из 5</li><li>В отзыве: «um travesseiro mais firme do que estávamos acostumados, mas já nos adaptamos bem rápido»</li><li>Отправляет сам Amazon (продавец — SWBL Imports), чехол снимается</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Есть и отзыв «Macio, mas esperava que fosse um pouco maior»</li><li>Размер в карточке не указан</li><li>Синтетика</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0DPMQC42F" target="_blank" rel="noopener"><span class="n">Amazon.com.br · отправка Amazon<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$25,68<small>R$ 143,01</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B0DPMQC42F" target="_blank" rel="noopener"><span class="n">Amazon.com.br · отправка Amazon<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$25,17<small>R$ 141,11</small></span></a></div></div>
     </div>
   </article>
   </div>
@@ -351,13 +426,13 @@ tbody th a{color:var(--text)}
         <li><span>Форма</span>Волна: валик под шею и углубление под голову</li>
         <li><span>Материал</span>Пена TEMPUR (memory foam), синтетика</li>
         <li><span>Размер</span>61 × 31 см, высота 10 / 7 см (M)</li>
-        <li><span>Отзывы</span>Tom's Guide, AARP, Medical News Today</li>
+        <li><span>Отзывы</span>Эксперты: Tom's Guide, AARP, Medical News Today. Покупатели версии США на Amazon: 3,9 ★ (4 585)</li>
       </ul>
       <div class="pc">
         <div class="plus"><h4>Плюсы</h4><ul><li>Самые сильные независимые обзоры среди всех вариантов</li><li>Жёсткая и стабильная, не проседает</li><li>Доставка в Рио быстрая: 7 рабочих дней (PAC)</li></ul></div>
-        <div class="minus"><h4>Минусы</h4><ul><li>Очень дорого в Бразилии</li><li>Пена с памятью формы держит тепло</li><li>61 × 31 см — сильно меньше наволочки</li></ul></div>
+        <div class="minus"><h4>Минусы</h4><ul><li>Очень дорого в Бразилии</li><li>Пена с памятью формы держит тепло</li><li>У покупателей американской версии (TEMPUR-Ergo Neck) — 3,9 ★ из 4 585 оценок; есть жалобы, что слишком твёрдая: «devido a dureza machuca a orelha»</li><li>61 × 31 см — сильно меньше наволочки</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.sleephouse.com.br/travesseiro-tempur-original--pillow-queen-m-61x31x107-061-x-031-m-tu0024_188/p" target="_blank" rel="noopener"><span class="n">Sleep House<small><span class="ok">●</span> доставка в Рио R$ 45,41 ($8,15), PAC, 7 раб. дней · <b>итого $416,25</b></small></span><span class="p">$408,09<small>R$ 2 272,51</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.sleephouse.com.br/travesseiro-tempur-original--pillow-queen-m-61x31x107-061-x-031-m-tu0024_188/p" target="_blank" rel="noopener"><span class="n">Sleep House<small><span class="ok">●</span> доставка в Рио R$ 48,13 ($8,58), PAC, 7 раб. дней · <b>итого $462,56</b></small></span><span class="p">$453,97<small>R$ 2 545,21</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="reconflex">
@@ -384,7 +459,7 @@ tbody th a{color:var(--text)}
         <div class="plus"><h4>Плюсы</h4><ul><li>Натуральный латекс — держит температуру нейтральнее пены</li><li>Жёсткость заявлена производителем</li><li>Съёмный хлопковый чехол</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Доставка в Рио — R$ 250 и 15 рабочих дней</li><li>60 × 40 см — меньше наволочки</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.reconflex.com.br/travesseiro-latex-natural-cervical-relax-40x60x12/p" target="_blank" rel="noopener"><span class="n">Reconflex — официальный магазин<small><span class="ok">●</span> доставка в Рио R$ 250 ($44,89), 15 раб. дней · <b>итого $114,93</b></small></span><span class="p">$70,04<small>R$ 390</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.reconflex.com.br/travesseiro-latex-natural-cervical-relax-40x60x12/p" target="_blank" rel="noopener"><span class="n">Reconflex — официальный магазин<small><span class="ok">●</span> доставка в Рио R$ 250 ($44,59), 15 раб. дней · <b>итого $114,15</b></small></span><span class="p">$69,56<small>R$ 390</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="duoflex">
@@ -398,20 +473,20 @@ tbody th a{color:var(--text)}
       <div class="thumbs"></div>
     </div>
     <div class="mbody">
-      <span class="rank r1">Средняя · производитель (фильтр Duoflex «Médio»)</span>
+      <span class="rank r2 topb">Топ-5</span> <span class="rank r1">Средняя · производитель (фильтр Duoflex «Médio»)</span>
       <h3>6. Duoflex Natural Látex Cervical LN2100</h3>
       <p class="brandline">Цервикальная подушка из натурального латекса под наволочку 50 × 70</p>
       <ul class="specs">
         <li><span>Форма</span>Волна: валики 12,5 и 11 см, углубление 9 см</li>
         <li><span>Материал</span>Натуральный латекс</li>
         <li><span>Размер</span>Под наволочку 50 × 70 см</li>
-        <li><span>Отзывы</span>4,1 ★ · 61 оценка (Amazon)</li>
+        <li><span>Отзывы</span>4,1 ★ · 62 оценки (Amazon)</li>
       </ul>
       <div class="pc">
         <div class="plus"><h4>Плюсы</h4><ul><li>Лучше всех садится в вашу наволочку</li><li>Натуральный латекс, хлопковый чехол на молнии, гарантия 2 года</li><li>Доставка в Рио проверена: 6 рабочих дней</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Средняя, а не жёсткая: если нужна именно жёсткая — смотрите другие варианты</li><li>Доставка из Empório подорожала до R$ 57,26</li><li>Не подходит при аллергии на латекс</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.emporiodolencol.com.br/travesseiro-natural-latex-cervical-50-x-70---duoflex-02849/p" target="_blank" rel="noopener"><span class="n">Empório do Lençol<small><span class="ok">●</span> доставка в Рио R$ 57,26 ($10,28), 6 раб. дней · <b>итого $56,97</b></small></span><span class="p">$46,69<small>R$ 259,99</small></span></a><a class="shop" href="https://www.amazon.com.br/dp/B0B9T7P6QQ" target="_blank" rel="noopener"><span class="n">Amazon.com.br · Distribuidora New<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$52,87<small>R$ 294,40</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.emporiodolencol.com.br/travesseiro-natural-latex-cervical-50-x-70---duoflex-02849/p" target="_blank" rel="noopener"><span class="n">Empório do Lençol<small><span class="ok">●</span> доставка в Рио R$ 57,26 ($10,21), 6 раб. дней · <b>итого $56,59</b></small></span><span class="p">$46,37<small>R$ 259,99</small></span></a><a class="shop" href="https://www.amazon.com.br/dp/B0B9T7P6QQ" target="_blank" rel="noopener"><span class="n">Amazon.com.br · Distribuidora New<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$52,51<small>R$ 294,40</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="reconvisco">
@@ -438,7 +513,7 @@ tbody th a{color:var(--text)}
         <div class="plus"><h4>Плюсы</h4><ul><li>Производитель прямо пишет «suporte firme» и «para fronhas de 50 × 70 cm»</li><li>Хлопковый съёмный чехол</li><li>Недорогая</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Доставка в Рио дороже самой подушки: R$ 250, 15 рабочих дней</li><li>Синтетика (вязкоупругая пена), может греть</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.reconflex.com.br/travesseiro-visco-cervical-firme-reconflex-45-x-65-x-11---14/p" target="_blank" rel="noopener"><span class="n">Reconflex — официальный магазин<small><span class="ok">●</span> доставка в Рио R$ 250 ($44,89), 15 раб. дней · <b>итого $82,61</b></small></span><span class="p">$37,71<small>R$ 210</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.reconflex.com.br/travesseiro-visco-cervical-firme-reconflex-45-x-65-x-11---14/p" target="_blank" rel="noopener"><span class="n">Reconflex — официальный магазин<small><span class="ok">●</span> доставка в Рио R$ 250 ($44,59), 15 раб. дней · <b>итого $82,05</b></small></span><span class="p">$37,46<small>R$ 210</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="sleepc">
@@ -462,10 +537,10 @@ tbody th a{color:var(--text)}
         <li><span>Отзывы</span>—</li>
       </ul>
       <div class="pc">
-        <div class="plus"><h4>Плюсы</h4><ul><li>Жёсткость указана в характеристиках: «Firme»</li><li>Дешёвая и быстрая доставка в Рио: 7 рабочих дней</li><li>Чехол из бельгийского трикотажа, снимается и стирается</li></ul></div>
-        <div class="minus"><h4>Минусы</h4><ul><li>Синтетика, держит тепло</li><li>60 × 40 см — меньше наволочки</li></ul></div>
+        <div class="plus"><h4>Плюсы</h4><ul><li>Жёсткость указана в характеристиках: «Firme»</li><li>Доставка в Рио дешёвая (PAC, 7 рабочих дней), когда товар есть</li><li>Чехол из бельгийского трикотажа, снимается и стирается</li></ul></div>
+        <div class="minus"><h4>Минусы</h4><ul><li>Сейчас нет в наличии (проверено 03.12.2026)</li><li>Синтетика, держит тепло</li><li>60 × 40 см — меньше наволочки</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.sleephouse.com.br/travesseiro-visco-firme-cervicale-60x40x10---sleep-complements-unica-sc0115_0/p" target="_blank" rel="noopener"><span class="n">Sleep House<small><span class="ok">●</span> доставка в Рио R$ 25,75 ($4,62), PAC, 7 раб. дней · <b>итого $59,75</b></small></span><span class="p">$55,13<small>R$ 307</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.sleephouse.com.br/travesseiro-visco-firme-cervicale-60x40x10---sleep-complements-unica-sc0115_0/p" target="_blank" rel="noopener"><span class="n">Sleep House<small><span class="unv">●</span> сейчас нет в наличии (03.12.2026)</small></span><span class="p">$60,23<small>R$ 337,70</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="fresh">
@@ -479,7 +554,7 @@ tbody th a{color:var(--text)}
       <div class="thumbs"></div>
     </div>
     <div class="mbody">
-      <span class="rank r1">Жёсткая · производитель (фильтр Duoflex «Firme») + отзывы</span>
+      <span class="rank r2 topb">Топ-4</span> <span class="rank r1">Жёсткая · производитель (фильтр Duoflex «Firme») + отзывы</span>
       <h3>9. Duoflex Fresh Cervical AT2100</h3>
       <p class="brandline">Цервикальная подушка из пены с массажными «гомос», под наволочку 50 × 70</p>
       <ul class="specs">
@@ -490,9 +565,9 @@ tbody th a{color:var(--text)}
       </ul>
       <div class="pc">
         <div class="plus"><h4>Плюсы</h4><ul><li>Жёсткость подтверждена фильтром Duoflex и отзывами: «Firme na medida certa»</li><li>Садится в наволочку 50 × 70</li><li>Недорогая</li></ul></div>
-        <div class="minus"><h4>Минусы</h4><ul><li>Кому-то слишком: «não serviu, duro, alto e desconfortável»</li><li>Полиуретан — самый простой материал в выборке</li><li>На Amazon осталось 7 шт.</li></ul></div>
+        <div class="minus"><h4>Минусы</h4><ul><li>Кому-то слишком: «não serviu, duro, alto e desconfortável»</li><li>Полиуретан — самый простой материал в выборке</li><li>На Amazon осталось 5 шт.</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B07D3N5811" target="_blank" rel="noopener"><span class="n">Amazon.com.br · Distribuidora New<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$20,45<small>R$ 113,90</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B07D3N5811" target="_blank" rel="noopener"><span class="n">Amazon.com.br · Distribuidora New<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$20,32<small>R$ 113,90</small></span></a></div></div>
     </div>
   </article>
   <article class="mcard fade" id="drcoluna">
@@ -506,20 +581,20 @@ tbody th a{color:var(--text)}
       <div class="thumbs"></div>
     </div>
     <div class="mbody">
-      <span class="rank r3">Жёсткая · по отзывам покупателей</span>
+      <span class="rank r2 topb">Топ-1</span> <span class="rank r3">Жёсткая · по отзывам покупателей</span>
       <h3>10. Dr. Coluna NASA Cervical</h3>
       <p class="brandline">Цервикальная «волна» из вязкоупругой пены с чехлом из бамбукового волокна</p>
       <ul class="specs">
         <li><span>Форма</span>Волна: валик под шею, углубление под голову</li>
         <li><span>Материал</span>Вязкоупругая пена с гелем, синтетика</li>
         <li><span>Размер</span>51 × 34 × 10 см</li>
-        <li><span>Отзывы</span>4,5 ★ · 564 оценки</li>
+        <li><span>Отзывы</span>4,5 ★ · 565 оценок</li>
       </ul>
       <div class="pc">
-        <div class="plus"><h4>Плюсы</h4><ul><li>Высокая оценка при большом числе отзывов: 4,5 из 5, 564 оценки</li><li>В отзывах: «Ele é bem firme, manteve a altura durante toda a noite», «Material firme, porém confortável»</li><li>Недорогая</li></ul></div>
+        <div class="plus"><h4>Плюсы</h4><ul><li>Высокая оценка при большом числе отзывов: 4,5 из 5, 565 оценок, 77% пятёрок</li><li>В отзывах: «Ele é bem firme, manteve a altura durante toda a noite», «Material firme, porém confortável»</li><li>Недорогая</li></ul></div>
         <div class="minus"><h4>Минусы</h4><ul><li>Кому-то слишком жёсткая: «a espuma muito firme não me adaptei»</li><li>51 × 34 см — маленькая для вашей наволочки</li><li>Синтетика</li></ul></div>
       </div>
-      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B09ZPVP58B" target="_blank" rel="noopener"><span class="n">Amazon.com.br · RelaxMedic<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$26,42<small>R$ 147,12</small></span></a></div></div>
+      <div class="buy"><h4>Где купить</h4><div class="shops"><a class="shop" href="https://www.amazon.com.br/dp/B09ZPVP58B" target="_blank" rel="noopener"><span class="n">Amazon.com.br · RelaxMedic<small><span class="unv">●</span> доставку в Рио проверить не удалось: Amazon не даёт сменить индекс без входа</small></span><span class="p">$26,24<small>R$ 147,12</small></span></a></div></div>
     </div>
   </article>
   </div>
@@ -533,7 +608,7 @@ tbody th a{color:var(--text)}
 
 <p class="note" style="margin-top:28px">Подушки не заменяют консультацию врача: если вы выбираете подушку из-за боли в шее, высоту лучше подобрать с ортопедом или физиотерапевтом.</p>
 
-<footer>Страница для личного пользования · цены на 02.12.2026 могут измениться · курс $1 = R$ 5,5686 (PTAX ЦБ Бразилии, 01.12.2026)<br>Фото котика: «<a href="https://commons.wikimedia.org/wiki/File:Black_Cat_sleeping_on_a_pillow.jpg" target="_blank" rel="noopener">Black Cat sleeping on a pillow</a>», MisterDesgraciao, CC BY-SA 4.0</footer>
+<footer>Страница для личного пользования · цены на 03.12.2026 могут измениться · курс $1 = R$ 5,6065 (PTAX ЦБ Бразилии, 03.12.2026)<br>Фото котика: «<a href="https://commons.wikimedia.org/wiki/File:Black_Cat_sleeping_on_a_pillow.jpg" target="_blank" rel="noopener">Black Cat sleeping on a pillow</a>», MisterDesgraciao, CC BY-SA 4.0</footer>
 </div>
 
 <!-- lightbox -->
