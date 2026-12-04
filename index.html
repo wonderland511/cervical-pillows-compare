@@ -187,9 +187,9 @@ footer{padding:40px 0 60px;color:var(--faint);font-size:13.5px}
 .mcard .rank{text-transform:none;letter-spacing:0;font-size:13px;line-height:1.3}
 .grouphead{display:flex;gap:14px;align-items:center;margin:0 0 6px}
 .shape-ico{flex:0 0 auto;width:64px;height:40px;color:var(--accent)}
-.tblhead{position:relative;padding-right:140px}
-.tblhead .sticker{position:absolute;right:6px;top:-26px;margin:0}
-@media (max-width:520px){.tblhead{padding-right:104px}.tblhead .sticker{top:-14px;right:2px}}
+.hero{position:relative}
+.hero .sticker{position:absolute;right:6px;bottom:26px;margin:0}
+@media (max-width:1000px){.hero .sticker{position:static;display:block;margin:18px 0 0 6px}}
 table small{color:var(--faint);font-size:12.5px}
 tbody th a{color:var(--text)}
 .backlink{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
@@ -225,6 +225,7 @@ tbody th a{color:var(--text)}
     <span class="chip">Курс ЦБ Бразилии (PTAX, продажа) на 03.12.2026: <b>$1 = R$ 5,6065</b></span>
     <span class="chip"><span class="ok">●</span> доставку в Рио проверила в корзине · <span class="glob">●</span> доставка в Бразилию есть, для Рио не проверить · <span class="unv">●</span> не удалось проверить</span>
   </div>
+  <img class="sticker" id="sticker" src="img/cat-black.jpg" alt="Милый чёрный котик спит на подушке" width="118" height="67">
 </header>
 
 
@@ -277,21 +278,6 @@ tbody th a{color:var(--text)}
       <span class="tprice">$48,99<small>Amazon США + доставка</small></span>
     </a>
   </div>
-</section>
-
-<section id="table">
-  <div class="tblhead">
-    <h2 class="fade">Вся выборка в одной таблице</h2>
-    <img class="sticker" id="sticker" src="img/cat-black.jpg" alt="Милый чёрный котик спит на подушке" width="118" height="67">
-  </div>
-  <p class="sub fade d1">На телефоне таблицу можно листать вбок. Название — ссылка на карточку ниже.</p>
-  <div class="tablewrap fade d2">
-    <table>
-      <thead><tr><th>Подушка</th><th>Форма</th><th>Жёсткость</th><th>Материал</th><th>Размер</th><th>Наволочка</th><th>Отзывы</th><th>Цена</th><th>Доставка в Рио</th><th>Итого</th></tr></thead>
-      <tbody><tr><th><a href="#duoflex">1. Duoflex Natural Látex Cervical LN2100</a></th><td>Волна</td><td>Средняя<br><small>производитель</small></td><td>Натуральный латекс</td><td>под 50 × 70</td><td><span class="ok">●</span> сядет</td><td>4,1 ★ (62)</td><td style="white-space:nowrap">$46,37<br><small>R$ 259,99</small></td><td><span class="ok">●</span> R$ 57,26<br><small>6 раб. дней</small></td><td style="white-space:nowrap"><b>$52,51</b></td></tr><tr><th><a href="#royal">2. Royal Therapy Memory Foam Pillow (Queen)</a></th><td>Волна</td><td>Средняя<br><small>отзывы</small></td><td>Вязкоупругая пена</td><td>61 × 35,5 см</td><td><span class="ok">●</span> сядет</td><td>4,3 ★ (12 066)</td><td style="white-space:nowrap">$78,90<br><small>R$ 442,34 с пошлинами</small></td><td><span class="glob">●</span> R$ 8,90<br><small>по Бразилии</small></td><td style="white-space:nowrap"><b>$80,49</b></td></tr><tr><th><a href="#jinyuhay">3. JINYUHAY — «бабочка» из memory foam</a></th><td>Бабочка</td><td>Средне-жёсткая<br><small>продавец; отзывы расходятся</small></td><td>Вязкоупругая пена</td><td>60 × 34 см</td><td><span class="ok">●</span> сядет</td><td>4,4 ★ (70)</td><td style="white-space:nowrap">$25,17<br><small>R$ 141,11</small></td><td><span class="unv">●</span> не проверена</td><td style="white-space:nowrap"><b>$25,17<br><small>+ доставка</small></b></td></tr><tr><th><a href="#zamat">4. ZAMAT Adjustable Cervical Pillow</a></th><td>Бабочка</td><td>Средняя<br><small>отзывы</small></td><td>Вязкоупругая пена</td><td>61 × 35,5 см</td><td><span class="ok">●</span> свободно</td><td>4,4 ★ (8 320)</td><td style="white-space:nowrap">$82,10<br><small>R$ 460,28 с пошлинами</small></td><td><span class="glob">●</span> R$ 8,90<br><small>по Бразилии</small></td><td style="white-space:nowrap"><b>$83,69</b></td></tr><tr><th><a href="#uttu">5. UTTU Sandwich Pillow (Queen)</a></th><td>Волна</td><td>Средняя<br><small>отзывы</small></td><td>Вязкоупругая пена UTTU Dynamic Foam</td><td>60 × 35 см</td><td><span class="ok">●</span> сядет</td><td>4,3 ★ (17 307)</td><td style="white-space:nowrap">$48,99<br><small>Amazon США</small></td><td><span class="unv">●</span> только США</td><td style="white-space:nowrap"><b>$48,99<br><small>+ доставка</small></b></td></tr><tr><th><a href="#reconvisco">6. Reconflex Visco Cervical Firme</a></th><td>Волна</td><td>Жёсткая<br><small>производитель</small></td><td>Вязкоупругая пена</td><td>45 × 65 см</td><td><span class="ok">●</span> сядет</td><td>—</td><td style="white-space:nowrap">$37,46<br><small>R$ 210</small></td><td><span class="ok">●</span> R$ 250<br><small>15 раб. дней</small></td><td style="white-space:nowrap"><b>$82,05</b></td></tr></tbody>
-    </table>
-  </div>
-  <p class="note">Ваша наволочка enVy COPPER Queen — 50,8 × 76,2 см, её обхват 2 × 50,8 = 101,6 см. Обхват подушки считала как 2 × (ширина + наибольшая высота). Садятся все шесть. Duoflex LN2100 и Reconflex Visco Cervical Firme производители делают под наволочку 50 × 70.</p>
 </section>
 
 <section id="cards">
